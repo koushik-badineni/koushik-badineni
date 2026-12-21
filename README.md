@@ -1,148 +1,74 @@
 
-<h1 align="center">Hi 👋, I'm Manikanta Koushik</h1>
-<h3 align="center">Aspiring Data Scientist | AI & ML Engineer | GenAI Enthusiast</h3>
+<h1 align="left">👋 Hi, I'm Manikanta Koushik</h1>
 
-<p align="center">
+<h3 align="left">
+📊 Data Science | 🤖 AI & Machine Learning | 🧠 Generative AI | ⚡ Agentic AI
+</h3>
+
+<h3>Building intelligent solutions. Turning data into insights. Creating AI-powered applications.</h3>
+
+Welcome to my GitHub profile!
+
+I'm a technology enthusiast passionate about Data Science, Machine Learning, Artificial Intelligence, and Generative AI.
+
+I enjoy building practical projects that combine Python programming, data analytics, machine learning, and Large Language Models.
+
+Currently, I'm working as an **LLM Application AI Engineering Intern at Innomatics Research Labs**, exploring SLMs, Context Engineering, Evals, Guardrails, and AI application deployment.
+
+My focus is on continuously improving my technical skills through hands-on projects, experimentation, and real-world problem solving.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/manikanta-koushik-61a935267/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/koushik-badineni">
-    <img src="https://komarev.com/ghpvc/?username=koushik-badineni&label=Profile%20Views&color=blue&style=flat" />
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+<h2>🛠️ Technologies & Skills</h2>
 
-- 🎓 B.Tech Computer Science (IoT) graduate, HITAM.
-- 📊 Passionate about Data Science, Machine Learning and Artificial Intelligence.
-- 🤖 Exploring Generative AI, LLMs and Agentic AI.
-- 💼 LLM Application AI Engineering Intern at Innomatics Research Labs.
-- 🔭 Building real-world projects using Python, Machine Learning and LangChain.
-- 🌱 Continuously learning and improving my problem-solving skills.
+**Programming:** Python, SQL
 
----
+**Data Science:** NumPy, Pandas, Statistics, EDA
 
-## 🛠️ Technical Skills
+**Visualization:** Matplotlib, Seaborn, Power BI
 
-**Programming & Database**
-- Python | SQL | MySQL
+**Machine Learning:** Scikit-learn, Feature Engineering, Model Evaluation
 
-**Data Science & Analytics**
-- NumPy | Pandas | Matplotlib | Seaborn
-- Statistics | EDA | Data Cleaning
+**Generative AI:** LLMs, LangChain, RAG, Prompt Engineering, Groq
 
-**Machine Learning**
-- Scikit-learn | Regression | Classification
-- Feature Engineering | Model Evaluation
-
-**Business Intelligence**
-- Power BI | DAX | Power Query
-
-**Generative AI**
-- LLMs | Groq | LangChain
-- Prompt Engineering | RAG
-- Vector Databases | Context Engineering
-
-**Tools**
-- Git | GitHub | VS Code | Google Colab
-- Streamlit | Jupyter Notebook
+**Tools:** Git, GitHub, VS Code, Streamlit, Jupyter Notebook
 
 ---
 
-## 🚀 Featured Projects
+<h2>🚀 Featured Projects</h2>
 
-### 🚗 Car Price Prediction System
-Machine Learning regression project using Random Forest and Scikit-learn.
-
-🔗 [GitHub Repository](https://github.com/koushik-badineni/Car-Price-Prediction-System-MSRP-Estimation-)
-
-🌐 [Live Demo](https://bkkegcp7lgqzgrc3oduv9k.streamlit.app/)
-
-### 📊 Blinkit Business Dashboard
-Business analytics dashboard built using Power BI.
-
-🔗 [GitHub Repository](https://github.com/koushik-badineni/blinkit-business-dashboard)
-
-### 🛒 Grocery Store SQL Analysis
-Analyzing customer, product and sales data using MySQL.
-
-🔗 [GitHub Repository](https://github.com/koushik-badineni/grocery-store-sql-analysis)
-
-### 🤖 Student Career Readiness Analyzer
-An LLM-powered application that evaluates career readiness and generates personalized improvement roadmaps.
-
-🔗 [GitHub Repository](https://github.com/koushik-badineni/student-career-analyzer)
-
-🌐 [Live Demo](https://student-career-analyzer-hmuwz2esobj2s3lc97mueo.streamlit.app/)
-
-### 📚 RAG College Assistant
-A Retrieval-Augmented Generation application that answers questions using college documents.
-
-🔗 [GitHub Repository](https://github.com/koushik-badineni/rag-college-assistant)
-
-🌐 [Live Demo](https://rag-college-assistant-4ajdvulb4yrauneobvycgo.streamlit.app/)
-
-### 📈 Amazon Fine Food Review Sentiment Analysis
-
-Sentiment analysis of customer reviews using Natural Language Processing.
-
-🔗 [GitHub Repository](https://github.com/koushik-badineni/amazon-fine-food-review-sentiment-analysis)
+- 🚗 <a href="https://github.com/koushik-badineni/Car-Price-Prediction-System-MSRP-Estimation">Car Price Prediction System</a>
+- 📊 <a href="https://github.com/koushik-badineni/blinkit-business-dashboard">Blinkit Business Dashboard</a>
+- 🛒 <a href="https://github.com/koushik-badineni/grocery-store-sql-analysis">Grocery Store SQL Analysis</a>
+- 🤖 <a href="https://github.com/koushik-badineni/student-career-analyzer">Student Career Readiness Analyzer</a>
+- 📚 <a href="https://github.com/koushik-badineni/rag-college-assistant">RAG College Assistant</a>
+- 📈 <a href="https://github.com/koushik-badineni/amazon-fine-food-review-sentiment-analysis">Amazon Fine Food Review Sentiment Analysis</a>
 
 ---
 
-## 📚 Currently Learning
+<h2>📚 Currently Learning</h2>
 
-- Advanced Generative AI
-- LangChain and LLM Applications
+- Generative AI & Large Language Models
 - Agentic AI
+- LangChain & Advanced RAG
 - Context Engineering
-- Model Evaluation and Guardrails
-- Deployment of AI Applications
+- Model Evaluation & Guardrails
 
 ---
 
-## 🎯 My Goals
+<h2>🎯 My Goal</h2>
 
-- Become a skilled Data Scientist and AI Engineer.
-- Build impactful real-world AI applications.
-- Improve Python, SQL and Machine Learning skills.
-- Explore Agentic AI and advanced RAG systems.
-- Contribute to open-source projects.
+To become a skilled Data Scientist and AI Engineer by continuously learning, building real-world applications, and solving meaningful problems.
 
----
+<h3>💡 My Motto</h3>
 
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/manikanta-koushik-61a935267/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://github.com/koushik-badineni">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=koushik-badineni&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=koushik-badineni&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=koushik-badineni&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-<h3 align="center">💡 My Motto</h3>
-
-<h4 align="center">"Keep Learning | Keep Building | Keep Growing 🚀"</h4>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+**Keep Learning | Keep Building | Keep Growing 🚀**
